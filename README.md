@@ -18,3 +18,11 @@ flutter run
   Бодит ажиллагаанд backend (REST / Firebase / Supabase) шаардлагатай.
   register/login/placeOrder функцүүдийг API дуудлагаар солино.
 - QPay нь одоогоор сонголт төдий; бодит төлбөр холбоогүй.
+
+## Web хувилбар
+
+App-ийг браузераар нээх: [https://miigaa-jpg.github.io/mobile/](https://miigaa-jpg.github.io/mobile/)
+
+QR кодыг утасны камераар уншуулж app-ийг нээнэ:
+
+![Bagaj app web QR код](docs/bagaj-web-qr.png)
